@@ -1,0 +1,25 @@
+shared:
+  primary:
+    tools:
+      - all
+    prompts:
+      - all
+    resources:
+      - all
+    options:
+      list_changed: false
+      resources_subscribe: false
+
+development:
+  adapter: solid_cable
+  polling_interval: 0.1.seconds
+
+#  minimal:
+#    tools: []
+#    prompts: []
+#    resources: []
+#    options:
+#      list_changed: false
+#      logging_enabled: false
+#      logging_level: :warn
+#      resources_subscribe: false

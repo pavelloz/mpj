@@ -23,5 +23,12 @@ module Mpj
     #
     # config.time_zone = "Central Time (US & Canada)"
     # config.eager_load_paths << Rails.root.join("extras")
+
+
+    config.action_mcp.name = "Friendly MCP (Master Control Program)"
+    config.action_mcp.version = "1.2.3"
+    config.action_mcp.logging_enabled = true
+    config.action_mcp.logging_level = :info
+    config.action_mcp.vibed_ignore_version = false
   end
 end
