@@ -62,4 +62,4 @@ group :test do
   gem "selenium-webdriver"
 end
 
-gem "actionmcp", "~> 0.50.13"
+gem "actionmcp", "~> 0.82.0"
